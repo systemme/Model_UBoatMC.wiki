@@ -1,4 +1,3 @@
-#U-Boat Module Control
 **Arduino Hardware Control + RaspberryPi Web Interface**
 
 **Project divided into three parts:**
